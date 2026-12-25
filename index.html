@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="TypoLab — Add text to photos, photo editor and A4 PDF maker by KurtCompany." />
+  <title>TypoLab — Add Text, Photo Editor &amp; PDF</title>
+  <link rel="icon" type="image/png" href="app-icon-512.png" />
+  <style>
+    :root {
+      --indigo: #4f46e5;
+      --violet: #7c3aed;
+      --ink: #0f172a;
+      --muted: #475569;
+      --card: #ffffff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: #f8fafc;
+      line-height: 1.6;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1e1b4b 0%, var(--indigo) 55%, var(--violet) 100%);
+      color: #fff;
+      padding: 56px 20px 64px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .brand { display: flex; align-items: center; gap: 18px; }
+    .brand img { width: 84px; height: 84px; border-radius: 22px; box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+    h1 { margin: 0; font-size: clamp(34px, 6vw, 52px); letter-spacing: -0.03em; }
+    .tagline { margin: 18px 0 0; font-size: clamp(17px, 2.4vw, 21px); color: #e0e7ff; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .badges span {
+      border: 1px solid rgba(199, 210, 254, 0.55);
+      background: rgba(255, 255, 255, 0.12);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    main { padding: 36px 20px 56px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 22px 18px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+    .card h2 { margin: 0 0 8px; font-size: 19px; color: var(--indigo); }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    .lang { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: var(--violet); }
+    section.block { margin-top: 28px; }
+    h3 { font-size: 20px; margin: 0 0 12px; }
+    ul.features { margin: 0; padding-left: 20px; color: var(--muted); }
+    ul.features li { margin: 4px 0; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 12px;
+      padding: 11px 18px;
+      background: linear-gradient(135deg, var(--indigo), var(--violet));
+      color: #fff;
+    }
+    .btn.secondary { background: #eef2ff; color: var(--indigo); }
+    footer { padding: 24px 20px 40px; color: var(--muted); font-size: 14px; text-align: center; }
+    a { color: var(--indigo); }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand">
+        <img src="app-icon-512.png" width="84" height="84" alt="TypoLab logo" />
+        <h1>TypoLab</h1>
+      </div>
+      <p class="tagline">Add Text to Photos &bull; Photo Editor &bull; A4 PDF Maker</p>
+      <div class="badges">
+        <span>Yazı Ekle, Fotoğraf &amp; PDF</span>
+        <span>Text, Foto-Editor &amp; PDF</span>
+        <span>Add Text, Photo &amp; PDF</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+      <div class="card">
+        <div class="lang">TÜRKÇE</div>
+        <h2>Fotoğraflara yazı ekle</h2>
+        <p>TypoLab ile fotoğraflarınıza şık yazılar ekleyin, efektlerle düzenleyin, 3B ve eğri yazılar kullanın ve tasarımlarınızı PNG, JPG veya A4 PDF olarak kaydedin.</p>
+      </div>
+      <div class="card">
+        <div class="lang">DEUTSCH</div>
+        <h2>Text auf Fotos schreiben</h2>
+        <p>Mit TypoLab fügen Sie Fotos stilvolle Texte hinzu, bearbeiten Bilder mit Effekten, nutzen 3D- und gebogene Texte und speichern Ihre Designs als PNG, JPG oder A4-PDF.</p>
+      </div>
+      <div class="card">
+        <div class="lang">ENGLISH</div>
+        <h2>Add text to photos</h2>
+        <p>TypoLab lets you add stylish text to photos, edit images with effects, use 3D and curved text, and save your designs as PNG, JPG or A4 PDF.</p>
+      </div>
+    </div>
+
+    <section class="block card">
+      <h3>Features &bull; Özellikler &bull; Funktionen</h3>
+      <ul class="features">
+        <li>Typography: fonts, colors, gradients, outlines, shadows, 3D depth, curved text and ready-made styles</li>
+        <li>Photo effects: brightness, contrast, saturation, blur, sepia, grayscale, sketch, vignette, crop and rotate</li>
+        <li>Layers, shapes, frames, brush and eraser</li>
+        <li>A4 portrait / landscape canvas with PDF export</li>
+        <li>Projects stored locally on your device &bull; Dark mode &bull; Turkish, German, English</li>
+        <li>TypoLab PRO: Monthly &euro;2.99 &bull; Yearly &euro;29.99</li>
+      </ul>
+    </section>
+
+    <section class="block card" id="support">
+      <h3>Support &bull; Destek &bull; Hilfe</h3>
+      <p style="color: var(--muted); margin: 0 0 6px;">
+        Questions, feedback or privacy requests? Contact the developer:<br />
+        Sorularınız, geri bildirimleriniz veya gizlilik talepleriniz için geliştiriciyle iletişime geçin:<br />
+        Fragen, Feedback oder Datenschutzanfragen? Kontaktieren Sie den Entwickler:
+      </p>
+      <p style="margin: 8px 0 0;">
+        <strong>KurtCompany</strong> (Murat Kurt)<br />
+        Hartlgasse 28/22<br />
+        1200 Wien, Austria / Österreich / Avusturya
+      </p>
+      <div class="links">
+        <a class="btn" href="privacy-policy.html">Privacy Policy &bull; Gizlilik Politikası &bull; Datenschutz</a>
+        <a class="btn secondary" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use (Apple EULA)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 KurtCompany &bull; TypoLab &bull; <a href="privacy-policy.html">Privacy Policy</a>
+  </footer>
+</body>
+</html>
